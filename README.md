@@ -19,6 +19,8 @@
 - [Trae](<Agent Tools/Trae.md>)
 - [DeepSeek Harness](<Agent Tools/DeepSeek Harness.md>)
 - [豆包工作](<Agent Tools/豆包工作.md>)
+- [Orca](<Agent Tools/Orca.md>)
+- [T3code](<Agent Tools/T3code.md>)
 
 
 ## Problems
